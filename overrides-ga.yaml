@@ -36,14 +36,14 @@ envs:
   - name: "PRODUCT_VERSION"
     value: "8.0.0"
   - name: "APACHE_ARTEMIS_VERSION"
-    value: "2.58.0.temporary-redhat-00064"
+    value: "2.58.0.temporary-redhat-00065"
 artifacts:
   - name: apache-artemis-bin
     target: apache-artemis-bin.zip
     url: http://download.devel.redhat.com/rcm-guest/staging/amq/scratch/amq-broker-8.0.0.SR1/amq-broker-8.0.0.SR1-bin.zip
-    md5: aa8a2544d227fd9f06aa1e2ed8c726a1
+    md5: dc8f7044f78ab335446226b0073113dc
     source-url: http://download.devel.redhat.com/rcm-guest/staging/amq/scratch/amq-broker-8.0.0.SR1/amq-broker-8.0.0.SR1-src.zip
-    source-md5: 7f56811f708d657ddbcd1d59b041f9be
+    source-md5: bb791131eb964742607468f887019f41
 modules:
   repositories:
     - name: cct_module
