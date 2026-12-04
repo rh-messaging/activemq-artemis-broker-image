@@ -30,12 +30,12 @@ envs:
   - name: "PRODUCT_VERSION"
     value: "7.14.2"
   - name: "APACHE_ARTEMIS_VERSION"
-    value: "2.53.0.redhat-00010"
+    value: "2.53.0.PATCH.3333"
 artifacts:
   - name: apache-artemis-bin
     target: apache-artemis-bin.zip
-    url: http://download.devel.redhat.com/devel/candidates/amq/amq-broker-7.14.2.CR1/amq-broker-7.14.2.CR1-bin.zip
-    md5: 66968752a696bdc416f81ff0a1f5008f
+    url: http://download.devel.redhat.com/devel/candidates/amq/amq-broker-7.14.2.PATCH.3333/amq-broker-7.14.2.PATCH.3333-bin.zip
+    md5: 1054873d5ce9fb34dcb748eec5c1b429
     source-url: http://download.devel.redhat.com/devel/candidates/amq/amq-broker-7.14.2.CR1/amq-broker-7.14.2.CR1-src.zip
     source-md5: d3303cb598a9bfa9964081e65d7cb2bf
 modules:
