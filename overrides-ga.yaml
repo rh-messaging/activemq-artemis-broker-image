@@ -2,7 +2,7 @@
 name: &name "amq-broker-7/amq-broker-714-rhel9"
 description: "Red Hat AMQ Broker 7.14.0 container image"
 version: &version "7.14.0"
-from: "registry.redhat.io/ubi9/openjdk-17@sha256:a575e6646348101484b12306ec47d26144d15ea2885f4d156cc5d8c5640c9869"
+from: "registry.redhat.io/ubi9/openjdk-17@sha256:7e3b5fc8b042dbb13f06370460ba88320fb0965e149cbf06197d1625316e9d74"
 labels:
   - name: "com.redhat.component"
     value: "amq-broker-rhel9-container"
